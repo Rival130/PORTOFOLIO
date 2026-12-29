@@ -1,0 +1,27 @@
+# Python bytecode and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Django local data and collected assets
+*.sqlite3
+staticfiles/
+media/
+
+# Environment variables and local secrets
+.env
+.env.*
+!.env.example
+
+# Local JavaScript dependencies
+node_modules/
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
