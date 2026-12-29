@@ -165,7 +165,7 @@ Email link loke aplikasaun email iha komputadór ka telefone. Link GitHub no lin
 
 - Troka naran, deskrisaun, esperiénsia, edukasaun, abilidade no projetu iha [templates/index.html](templates/index.html).
 - Hadia menu no footer iha [templates/snippets/navbar.html](templates/snippets/navbar.html) no [templates/snippets/footer.html](templates/snippets/footer.html).
-- Troka imajen perfil iha `static/img/RIVALDO.jpg`; atualiza `alt` text iha `templates/index.html` bainhira imajen ka nia konteúdu troka.
+- Troka imajen perfil iha `static/img/RIVALDO_FORMAL.png`; atualiza `alt` text iha `templates/index.html` bainhira imajen ka nia konteúdu troka.
 - Troka favicon iha `static/img/favicon.svg`.
 - Hadia layout no kor iha [static/css/main.css](static/css/main.css); hadia interasaun iha [static/js/main.js](static/js/main.js).
 - Ajusta secret, `DEBUG`, allowed hosts no konfigurasaun deployment liuhusi environment variables, la'ós liuhusi hatama segredo iha source code.
