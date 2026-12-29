@@ -79,7 +79,7 @@ Bootstrap no Bootstrap Icons nia ficheiru estátiku inklui ona iha `static/vendo
     |-- css/
     |   `-- main.css
     |-- img/
-    |   |-- RIVALDO.jpg
+    |   |-- RIVALDO_FORMAL.png
     |   `-- favicon.svg
     |-- js/
     |   `-- main.js
